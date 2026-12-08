@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-08T01:17:42.713Z",
-  "lastAttemptAt": "2026-12-08T01:17:42.713Z",
+  "generatedAt": "2026-12-08T23:07:35.125Z",
+  "lastAttemptAt": "2026-12-08T23:07:35.125Z",
   "sources": [
     {
       "company": "Welo Data",
       "url": "https://api.lever.co/v0/postings/weloglobal?mode=json",
-      "checkedAt": "2026-12-08T01:17:42.713Z",
+      "checkedAt": "2026-12-08T23:07:35.125Z",
       "ok": true
     },
     {
       "company": "RWS",
       "url": "https://api.lever.co/v0/postings/rws?mode=json",
-      "checkedAt": "2026-12-08T01:17:42.713Z",
+      "checkedAt": "2026-12-08T23:07:35.125Z",
       "ok": true
     },
     {
       "company": "BJAK",
       "url": "https://api.ashbyhq.com/posting-api/job-board/bjakcareer",
-      "checkedAt": "2026-12-08T01:17:42.713Z",
+      "checkedAt": "2026-12-08T23:07:35.125Z",
       "ok": true
     }
   ],
