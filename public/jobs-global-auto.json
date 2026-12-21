@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-21T03:59:50.000Z",
-  "lastAttemptAt": "2026-12-21T03:59:50.000Z",
+  "generatedAt": "2026-12-21T20:49:35.600Z",
+  "lastAttemptAt": "2026-12-21T20:49:35.600Z",
   "sources": [
     {
       "company": "Welo Data",
       "url": "https://api.lever.co/v0/postings/weloglobal?mode=json",
-      "checkedAt": "2026-12-21T03:59:50.000Z",
+      "checkedAt": "2026-12-21T20:49:35.600Z",
       "ok": true
     },
     {
       "company": "RWS",
       "url": "https://api.lever.co/v0/postings/rws?mode=json",
-      "checkedAt": "2026-12-21T03:59:50.000Z",
+      "checkedAt": "2026-12-21T20:49:35.600Z",
       "ok": true
     },
     {
       "company": "BJAK",
       "url": "https://api.ashbyhq.com/posting-api/job-board/bjakcareer",
-      "checkedAt": "2026-12-21T03:59:50.000Z",
+      "checkedAt": "2026-12-21T20:49:35.600Z",
       "ok": true
     }
   ],
@@ -28,6 +28,14 @@
       "location": "China / China / Remote - Europe / Remote, Worldwide",
       "kind": "Freelance",
       "url": "https://jobs.lever.co/weloglobal/b426802e-e06a-48a9-94cf-58741da49675",
+      "eligibility": "待逐岗核对正文与地区资格"
+    },
+    {
+      "company": "Welo Data",
+      "title": "Quality Manager",
+      "location": "Jinan, China / Jinan, China",
+      "kind": "Full Time",
+      "url": "https://jobs.lever.co/weloglobal/ecd952c3-1c31-4606-9e2d-b5a1f356977c",
       "eligibility": "待逐岗核对正文与地区资格"
     },
     {
