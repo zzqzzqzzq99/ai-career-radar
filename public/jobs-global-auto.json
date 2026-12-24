@@ -1,35 +1,27 @@
 {
-  "generatedAt": "2026-12-24T04:55:27.684Z",
-  "lastAttemptAt": "2026-12-24T04:55:27.684Z",
+  "generatedAt": "2026-12-24T18:19:36.895Z",
+  "lastAttemptAt": "2026-12-24T18:19:36.895Z",
   "sources": [
     {
       "company": "Welo Data",
       "url": "https://api.lever.co/v0/postings/weloglobal?mode=json",
-      "checkedAt": "2026-12-24T04:55:27.684Z",
+      "checkedAt": "2026-12-24T18:19:36.895Z",
       "ok": true
     },
     {
       "company": "RWS",
       "url": "https://api.lever.co/v0/postings/rws?mode=json",
-      "checkedAt": "2026-12-24T04:55:27.684Z",
+      "checkedAt": "2026-12-24T18:19:36.895Z",
       "ok": true
     },
     {
       "company": "BJAK",
       "url": "https://api.ashbyhq.com/posting-api/job-board/bjakcareer",
-      "checkedAt": "2026-12-24T04:55:27.684Z",
+      "checkedAt": "2026-12-24T18:19:36.895Z",
       "ok": true
     }
   ],
   "items": [
-    {
-      "company": "Welo Data",
-      "title": "AI Trainers Network - Chinese (Simplified)",
-      "location": "China / China / Remote - Europe / Remote, Worldwide",
-      "kind": "Freelance",
-      "url": "https://jobs.lever.co/weloglobal/b426802e-e06a-48a9-94cf-58741da49675",
-      "eligibility": "待逐岗核对正文与地区资格"
-    },
     {
       "company": "Welo Data",
       "title": "Quality Manager",
